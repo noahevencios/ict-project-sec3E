@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Background Gambar</title>
+<style>
+  body {
+    background-image: url('c:\Users\Lenovo\Pictures\“Where power meets elegance_ 🏎️🔥.jpg'); // Ganti 'url(../../Pictures/“Where power meets elegance_ 🏎️🔥.jpg)
+  ' dengan nama file gambar Anda
+    background-repeat: no-repeat; // Agar gambar tidak berulang
+    background-size: cover; // Agar gambar menutupi seluruh layar
+    background-position: center; // Memposisikan gambar di tengah
+    /* height: 100vh; // Jika ingin memastikan tinggi penuh */
+  }
+</style>
+</head>
+<body>
+
+  <h1>Selamat Datang di Halaman Kami!</h1>
+  <p>Ini adalah konten halaman dengan latar belakang gambar.</p
+
+</body>
+</html>

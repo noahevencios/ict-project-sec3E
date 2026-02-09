@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Portofolio Biodata</title>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #ff0000, #0000ff, #800080);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 25px;
+            width: 400px;
+            border-radius: 10px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+
+        h1, h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 10px;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .section {
+            margin-top: 20px;
+        }
+
+        button {
+            margin-top: 20px;
+            width: 100%;
+            padding: 10px;
+            background: linear-gradient(to right, red, blue, purple);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            opacity: 0.85;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Portofolio Biodata</h1>
+
+    <div class="section">
+        <h2>Biodata Diri</h2>
+
+        <label>Nama Lengkap</label>
+        <input type="text" placeholder="Masukkan nama">
+
+        <label>Tempat, Tanggal Lahir</label>
+        <input type="text" placeholder="Contoh: Jakarta, 1 Januari 2005">
+
+        <label>Email</label>
+        <input type="email" placeholder="email@gmail.com">
+
+        <label>Alamat</label>
+        <input type="text" placeholder="Masukkan alamat">
+    </div>
+
+    <div class="section">
+        <h2>Riwayat Pendidikan</h2>
+
+        <label>SD</label>
+        <input type="text" placeholder="Nama SD & Tahun">
+
+        <label>SMP</label>
+        <input type="text" placeholder="Nama SMP & Tahun">
+
+        <label>SMA/SMK</label>
+        <input type="text" placeholder="Nama SMA/SMK & Tahun">
+
+        <label>Perguruan Tinggi</label>
+        <input type="text" placeholder="Jika ada">
+    </div>
+
+    <button>Simpan</button>
+</div>
+
+</body>
+</html>
